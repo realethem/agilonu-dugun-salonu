@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://agilonudugununsalonu.com/</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- Hero image -->
+    <image:image>
+      <image:loc>https://agilonudugununsalonu.com/img/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-05-21%20000026.png</image:loc>
+      <image:title>Ağılönü Düğün Salonu – Çiçekli Gelin Masası Dekorasyonu</image:title>
+      <image:caption>Beyaz çiçeklerle süslenmiş gelin masası, şık düğün dekorasyonu</image:caption>
+    </image:image>
+
+    <!-- About image 1 -->
+    <image:image>
+      <image:loc>https://agilonudugununsalonu.com/img/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-05-20%20235920.png</image:loc>
+      <image:title>Ağılönü Düğün Salonu – Beyaz Düğün Köşesi Dekorasyonu</image:title>
+      <image:caption>Klasik beyaz perde ve çiçeklerle hazırlanmış düğün köşesi dekorasyonu</image:caption>
+    </image:image>
+
+    <!-- About image 2 -->
+    <image:image>
+      <image:loc>https://agilonudugununsalonu.com/img/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-05-21%20000000.png</image:loc>
+      <image:title>Ağılönü Düğün Salonu – Nişan Köşesi Kırmızı Altın Dekor</image:title>
+      <image:caption>Kırmızı kanepe ve altın aksesurlarla hazırlanmış nişan köşesi dekorasyonu</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

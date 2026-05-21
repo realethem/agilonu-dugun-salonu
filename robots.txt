@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://agilonudugununsalonu.com/sitemap.xml
+
+# Crawl-delay — sunucu yüküne göre ayarlayın
+Crawl-delay: 5
+
+# İçerik dışı dosyaları engelle
+Disallow: /*.json$
